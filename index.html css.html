@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Registration / Service Request Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Company Registration / Service Request Form</h1>
+
+<form>
+
+<fieldset>
+<legend>Personal Information</legend>
+
+<label for="fullname">Full Name</label>
+<input type="text" id="fullname" name="fullname"
+required minlength="3" maxlength="50"
+pattern="[A-Za-z ]+">
+
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" required>
+
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone"
+required pattern="[0-9]{10,15}">
+
+</fieldset>
+
+<fieldset>
+<legend>Company Information</legend>
+
+<label for="company">Company Name</label>
+<input type="text" id="company" name="company"
+required minlength="2">
+
+<label for="website">Company Website</label>
+<input type="url" id="website" name="website">
+
+<label for="size">Company Size</label>
+<select id="size" name="size" required>
+<option value="">Select</option>
+<option>1-10 Employees</option>
+<option>11-50 Employees</option>
+<option>51-100 Employees</option>
+<option>100+ Employees</option>
+</select>
+
+<label for="industry">Industry</label>
+<input type="text" id="industry" name="industry" required>
+
+</fieldset>
+
+<fieldset>
+<legend>Service Request</legend>
+
+<p>Service Type</p>
+
+<input type="radio" id="web" name="service" required>
+<label for="web">Website Development</label><br>
+
+<input type="radio" id="app" name="service">
+<label for="app">Mobile App</label><br>
+
+<input type="radio" id="design" name="service">
+<label for="design">Graphic Design</label>
+
+<p>Preferred Contact Method</p>
+
+<input type="checkbox" id="emailcontact">
+<label for="emailcontact">Email</label>
+
+<input type="checkbox" id="phonecontact">
+<label for="phonecontact">Phone</label>
+
+<input type="checkbox" id="whatsapp">
+<label for="whatsapp">WhatsApp</label>
+
+<label for="date">Appointment Date</label>
+<input type="date" id="date" required>
+
+<label for="time">Appointment Time</label>
+<input type="time" id="time" required>
+
+<label for="budget">Budget Range ($)</label>
+<input type="number" id="budget"
+min="100" max="100000" required>
+
+<label for="message">Additional Information</label>
+<textarea id="message"
+rows="5"
+maxlength="300"
+required></textarea>
+
+</fieldset>
+
+<fieldset>
+<legend>Agreement</legend>
+
+<input type="checkbox" id="agree" required>
+<label for="agree">I agree to the Terms and Conditions.</label>
+
+</fieldset>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

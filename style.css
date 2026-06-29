@@ -1,0 +1,95 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f8d7ff, #e0bbff);
+    margin: 0;
+    padding: 30px;
+}
+
+.container{
+    width: 70%;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(128, 0, 128, 0.2);
+}
+
+h1{
+    text-align: center;
+    color: #8e44ad;
+    margin-bottom: 20px;
+}
+
+fieldset{
+    border: 2px solid #d291ff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #fff7fd;
+}
+
+legend{
+    color: #c2185b;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+label{
+    display: block;
+    margin-top: 10px;
+    color: #6a1b9a;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 2px solid #e1bee7;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline: none;
+    border-color: #ba68c8;
+    box-shadow: 0 0 8px rgba(186, 104, 200, 0.5);
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width: auto;
+    margin-right: 5px;
+}
+
+button{
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+button[type="submit"]{
+    background: #c2185b;
+}
+
+button[type="submit"]:hover{
+    background: #ad1457;
+}
+
+button[type="reset"]{
+    background: #8e44ad;
+}
+
+button[type="reset"]:hover{
+    background: #6a1b9a;
+}
